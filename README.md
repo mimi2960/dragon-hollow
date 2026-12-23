@@ -1,6 +1,6 @@
 # Dragon Hollow
 
-A gentle 3D dragon adventure: hatch a dragon, solve mysteries, learn kindness, earn a shy dragon's trust and fly.
+A gentle 3D dragon adventure: hatch a dragon, solve mysteries, learn kindness, earn a shy dragon's trust and fly. Win coins and save them in the Dragon Bank, hatch more baby dragons and choose who follows you, and fly sky missions over other worlds.
 
 **Play:** https://mimi2960.github.io/dragon-hollow/ (works on iPad, phone and computer; progress is saved in your browser).
 
